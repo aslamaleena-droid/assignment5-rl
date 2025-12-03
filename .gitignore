@@ -1,0 +1,11 @@
+# virtual env
+.venv/
+
+# model weights (can be large)
+models/
+
+# python cache
+__pycache__/
+
+# macOS fluff
+.DS_Store
